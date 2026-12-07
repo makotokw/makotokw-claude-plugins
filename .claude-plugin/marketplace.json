@@ -1,0 +1,16 @@
+{
+  "name": "makotokw-claude-plugins",
+  "owner": {
+    "name": "Makoto Kawasaki"
+  },
+  "plugins": [
+    {
+      "name": "makotokw",
+      "description": "makotokw’s public custom skill collection",
+      "source": {
+        "type": "git",
+        "url": "git@github.com:makotokw/makotokw-claude-plugins.git"
+      }
+    }
+  ]
+}

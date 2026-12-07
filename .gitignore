@@ -1,0 +1,7 @@
+/.idea
+.DS_Store
+
+# AI Agents
+AGENTS.override.md
+CLAUDE.local.md
+.claude/*.local.json
