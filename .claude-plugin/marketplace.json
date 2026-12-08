@@ -1,16 +1,14 @@
 {
   "name": "makotokw-claude-plugins",
+  "description": "makotokw's public custom skill collection for Claude",
   "owner": {
     "name": "Makoto Kawasaki"
   },
   "plugins": [
     {
-      "name": "makotokw",
-      "description": "makotokw’s public custom skill collection",
-      "source": {
-        "type": "git",
-        "url": "git@github.com:makotokw/makotokw-claude-plugins.git"
-      }
+      "name": "reading",
+      "description": "Reading and book-related skills",
+      "source": "./plugins/reading"
     }
   ]
 }

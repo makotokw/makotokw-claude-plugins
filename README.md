@@ -6,16 +6,11 @@ Public custom skills for Claude. Skills (`SKILL.md`) work anywhere Claude does â
 
 ### Claude Code
 
-This repository is also distributed as a Claude Code plugin marketplace:
+This repository is also distributed as a Claude Code plugin marketplace. Install a plugin (e.g. `reading`) with:
 
-1. Add this repository as a plugin marketplace:
-   ```
-   /plugin marketplace add makotokw/makotokw-claude-plugins
-   ```
-2. Install the plugin:
-   ```
-   /plugin install makotokw@makotokw-claude-plugins
-   ```
+```
+claude plugin install reading --marketplace makotokw/makotokw-claude-plugins
+```
 
 ### claude.ai (web/desktop)
 
